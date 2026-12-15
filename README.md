@@ -1,86 +1,121 @@
-# Moslhey
+<!-- MOSLHEY | GitHub Showcase -->
+<p align="center">
+  <img src="assets/moslhey-banner.svg" alt="Moslhey — Build. Innovate. Engineer." width="100%" />
+</p>
+
+<h1 align="center">Mahmoud Mohammed Moslhey</h1>
+<h3 align="center">Full Stack Developer · Backend Engineering · AI Applications</h3>
 
 <p align="center">
-  <img src="assets/moslhey-banner.svg" alt="Moslhey — Build, Innovate, Engineer" width="100%" />
+  I build practical software products, connect systems, and turn ideas into maintainable applications.
 </p>
 
 <p align="center">
-  <strong>Mahmoud Mohammed Moslhey</strong><br/>
-  Full Stack Developer · AI Applications · Cloud & DevOps
+  <a href="https://github.com/Moslhi?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-F07824?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" />
+  </a>
+  <a href="https://github.com/Moslhi/portfolio2">
+    <img src="https://img.shields.io/badge/Visit-Portfolio-24282B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" />
+  </a>
 </p>
 
 <p align="center">
-  Building practical software products across web development, backend systems, AI integrations, and infrastructure.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Moslhi/portfolio2"><strong>Explore Portfolio</strong></a>
-  ·
-  <a href="https://github.com/Moslhi?tab=repositories"><strong>All Repositories</strong></a>
+  <a href="https://github.com/Moslhi"><img src="https://img.shields.io/badge/GitHub-Moslhi-111315?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Brand-Moslhey-F07824?style=flat-square" alt="Moslhey brand" />
+  <img src="https://img.shields.io/badge/Location-Egypt-24282B?style=flat-square" alt="Egypt" />
 </p>
 
 ---
 
-## Brand Identity
+## / 01 — About
 
-- **Primary:** Orange `#F07824`
-- **Background:** Charcoal `#111315`
-- **Surface:** Graphite `#24282B`
-- **Text:** Off-white `#F5F5F5`
-- **Muted text:** Gray `#B9BEC2`
-- **Visual direction:** Minimal, technical, high-contrast, and professional. Purple is not part of the brand palette.
+I'm a Full Stack Developer interested in building useful, reliable software. I enjoy working across the application lifecycle — from user-facing interfaces to backend services, data, and integrations.
 
-## About
+My current direction is to deepen my backend engineering skills and build practical AI-powered applications, while expanding my knowledge of Linux, networking, cloud infrastructure, and DevOps.
 
-I'm a Full Stack Developer focused on building useful, maintainable applications. My work combines frontend experiences, backend services, databases, and integrations. I also bring practical familiarity with business workflows, accounting operations, and Odoo ERP.
+**How I approach engineering:** understand the problem, design a clear solution, build deliberately, test the result, and keep improving.
 
-My current direction is to strengthen backend engineering and expand into AI application development, Linux, networking, cloud infrastructure, and DevOps.
+## / 02 — Featured Work
 
-## Focus Areas
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ NOVA System</h3>
+      <p><strong>Backend API · Industrial Supervision</strong></p>
+      <p>An ASP.NET Core backend project for dashboard services and industrial supervision workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/ASP.NET_Core-Backend-512BD4?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <a href="https://github.com/Moslhi/NovaSystem"><strong>View repository →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚚 WayFlow Assist</h3>
+      <p><strong>Shipment & Delivery Management</strong></p>
+      <p>A web-based project for managing shipments, delivery representatives, and operational account workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111315" />
+        <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase&logoColor=111315" />
+      </p>
+      <a href="https://github.com/Moslhi/wayflow-assist"><strong>View repository →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧭 Moslhey Portfolio</h3>
+      <p><strong>Personal Portfolio · Responsive Web</strong></p>
+      <p>A bilingual portfolio built with React, TypeScript, and Vite, including Arabic RTL support and project case studies.</p>
+      <a href="https://github.com/Moslhi/portfolio2"><strong>View repository →</strong></a>
+    </td>
+  </tr>
+</table>
 
-| Area | Tools and Topics |
+## / 03 — Technology
+
+### Development
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,nodejs,html,css,tailwind,vite" alt="Development technologies" />
+</p>
+
+### Data & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,git,github,vscode,docker" alt="Data and development tools" />
+</p>
+
+### Business Systems
+- Odoo ERP
+- Microsoft Office
+
+## / 04 — Current Focus
+
+| Area | What I'm working toward |
 |---|---|
-| Frontend | React, JavaScript, TypeScript, HTML, CSS |
-| Backend | Node.js, REST APIs, server-side fundamentals |
-| Databases | MongoDB, PostgreSQL fundamentals |
-| AI | AI-powered applications, chatbot workflows, API integration |
-| Cloud & DevOps | Linux, networking, deployment, cloud fundamentals |
-| Tools | Git, GitHub, VS Code |
-| Business Systems | Odoo ERP, Microsoft Office |
+| Backend Engineering | API design, application architecture, authentication, and database design |
+| AI Applications | Integrating AI capabilities into useful software products |
+| Cloud & DevOps | Linux, networking, deployment, containers, and cloud fundamentals |
+| Engineering Quality | Security awareness, testing, documentation, and maintainability |
 
-## Selected Projects
+## / 05 — Principles
 
-### [Moslhey Portfolio](https://github.com/Moslhi/portfolio2)
-Bilingual personal portfolio built with React, TypeScript, and Vite. Includes responsive layouts, Arabic RTL support, project case studies, and interactive visual elements.
-
-### [WayFlow Assist](https://github.com/Moslhi/wayflow-assist)
-A shipment and delivery workflow project. The repository is being prepared with clearer setup instructions and safer environment configuration.
-
-### [NOVA System](https://github.com/Moslhi/NovaSystem)
-A software project exploring industrial supervision workflows. It is presented as a supervisory layer alongside PLC/SCADA systems, not as a replacement for industrial control or safety systems.
-
-> Project status and capabilities may evolve. Please refer to each repository's README for current implementation details.
-
-## Currently Improving
-
-- Backend architecture, APIs, and database design.
-- Building reliable AI-powered product features.
-- Linux, networking, cloud infrastructure, and deployment.
-- Testing, documentation, security, and maintainable code.
-
-## Engineering Principles
-
-- Keep secrets out of source control.
+- Build for real problems, not just demos.
+- Keep code understandable and maintainable.
+- Treat security and reliability as engineering requirements.
 - Document setup and configuration clearly.
-- Prefer understandable, maintainable solutions.
-- Distinguish implemented features from planned work and demos.
+- Be honest about what is implemented and what is still evolving.
 
-## Connect
-
-- GitHub: [@Moslhi](https://github.com/Moslhi)
-
----
+## / 06 — Connect
 
 <p align="center">
-  <sub>Built with care · Brand identity: Moslhey</sub>
+  <a href="https://github.com/Moslhi">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Moslhi-111315?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <a href="https://github.com/Moslhi/portfolio2">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-F07824?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><strong>MOSLHEY</strong> · BUILD · INNOVATE · ENGINEER</sub>
 </p>
