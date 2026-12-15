@@ -1,47 +1,66 @@
 # Moslhey
 
-### Mahmoud Mohammed Moslhey
+<p align="center">
+  <strong>Mahmoud Mohammed Moslhey</strong><br/>
+  Full Stack Developer · AI Applications · Cloud & DevOps
+</p>
 
-### Full Stack Developer | AI & Cloud/DevOps Enthusiast
+<p align="center">
+  Building practical software products across web development, backend systems, AI integrations, and infrastructure.
+</p>
 
-I build web applications and explore practical ways to use AI, cloud infrastructure, and automation to solve real-world problems.
-
-- **Focus:** Full Stack Development, AI-powered applications, Cloud & DevOps
-- **Currently learning:** Cloud infrastructure, Linux, networking, deployment, and AI application development
-- **Interested in:** Scalable systems, clean user experiences, automation, and continuous improvement
+<p align="center">
+  <a href="https://github.com/Moslhi/portfolio2"><strong>Explore Portfolio</strong></a>
+  ·
+  <a href="https://github.com/Moslhi?tab=repositories"><strong>All Repositories</strong></a>
+</p>
 
 ---
 
-## About Me
+## About
 
-I'm a developer with hands-on experience building frontend and backend web projects. I also have experience with accounting workflows and Odoo ERP, which helps me understand business processes as well as the technology behind them.
+I'm a Full Stack Developer focused on building useful, maintainable applications. My work combines frontend experiences, backend services, databases, and integrations. I also bring practical familiarity with business workflows, accounting operations, and Odoo ERP.
 
-My goal is to grow into an engineer who can build complete products—from the user interface and backend services to deployment and infrastructure.
+My current direction is to strengthen backend engineering and expand into AI application development, Linux, networking, cloud infrastructure, and DevOps.
 
-## Technical Areas
+## Focus Areas
 
-| Area | Technologies / Topics |
+| Area | Tools and Topics |
 |---|---|
-| Frontend | React, JavaScript, HTML, CSS |
-| Backend | Node.js, REST APIs |
-| Databases | MongoDB and relational database fundamentals |
+| Frontend | React, JavaScript, TypeScript, HTML, CSS |
+| Backend | Node.js, REST APIs, server-side fundamentals |
+| Databases | MongoDB, PostgreSQL fundamentals |
+| AI | AI-powered applications, chatbot workflows, API integration |
+| Cloud & DevOps | Linux, networking, deployment, cloud fundamentals |
 | Tools | Git, GitHub, VS Code |
-| AI | AI-powered applications, chatbots, API integration |
-| Cloud & DevOps | Linux, networking, cloud fundamentals, deployment (learning) |
 | Business Systems | Odoo ERP, Microsoft Office |
 
-> This list reflects technologies and areas I've worked with or am actively developing. I'm continuously improving my skills.
+## Selected Projects
 
-## Featured Work
+### [Moslhey Portfolio](https://github.com/Moslhi/portfolio2)
+Bilingual personal portfolio built with React, TypeScript, and Vite. Includes responsive layouts, Arabic RTL support, project case studies, and interactive visual elements.
 
-I'm reviewing and organizing my repositories to highlight the strongest projects here. Each featured project will include a clear description, technology stack, screenshots, setup instructions, and what I built.
+### [WayFlow Assist](https://github.com/Moslhi/wayflow-assist)
+A shipment and delivery workflow project. The repository is being prepared with clearer setup instructions and safer environment configuration.
 
-## Current Focus
+### [NOVA System](https://github.com/Moslhi/NovaSystem)
+A software project exploring industrial supervision workflows. It is presented as a supervisory layer alongside PLC/SCADA systems, not as a replacement for industrial control or safety systems.
 
-- Strengthening full stack engineering fundamentals.
-- Building useful AI-powered applications.
-- Learning Linux, networking, cloud infrastructure, and DevOps workflows.
-- Improving project quality through documentation, testing, and deployment.
+> Project status and capabilities may evolve. Please refer to each repository's README for current implementation details.
+
+## Currently Improving
+
+- Backend architecture, APIs, and database design.
+- Building reliable AI-powered product features.
+- Linux, networking, cloud infrastructure, and deployment.
+- Testing, documentation, security, and maintainable code.
+
+## Engineering Principles
+
+- Keep secrets out of source control.
+- Document setup and configuration clearly.
+- Prefer understandable, maintainable solutions.
+- Distinguish implemented features from planned work and demos.
 
 ## Connect
 
@@ -49,4 +68,6 @@ I'm reviewing and organizing my repositories to highlight the strongest projects
 
 ---
 
-*Thanks for visiting. Feel free to explore my repositories and follow my progress.*
+<p align="center">
+  <sub>Built with care · Brand identity: Moslhey</sub>
+</p>
