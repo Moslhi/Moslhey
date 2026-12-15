@@ -38,39 +38,68 @@ My current direction is to deepen my backend engineering skills and build practi
 ## / 02 — Featured Work
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ NOVA System</h3>
-      <p><strong>Backend API · Industrial Supervision</strong></p>
-      <p>An ASP.NET Core backend project for dashboard services and industrial supervision workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/ASP.NET_Core-Backend-512BD4?style=flat-square" />
-        <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-      <a href="https://github.com/Moslhi/NovaSystem"><strong>View repository →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚚 WayFlow Assist</h3>
-      <p><strong>Shipment & Delivery Management</strong></p>
-      <p>A web-based project for managing shipments, delivery representatives, and operational account workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111315" />
-        <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase&logoColor=111315" />
-      </p>
-      <a href="https://github.com/Moslhi/wayflow-assist"><strong>View repository →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🧭 Moslhey Portfolio</h3>
-      <p><strong>Personal Portfolio · Responsive Web</strong></p>
-      <p>A bilingual portfolio built with React, TypeScript, and Vite, including Arabic RTL support and project case studies.</p>
-      <a href="https://github.com/Moslhi/portfolio2"><strong>View repository →</strong></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ NOVA System
+
+**Backend Engineering · Industrial Dashboard API**
+
+A backend API for the NOVA dashboard, built to support application data, identity, authorization, and industrial service workflows.
+
+**My role:** Backend development, focusing on API structure, data access, authentication, and authorization components.
+
+**Core components**
+- ASP.NET Core Web API on .NET 10
+- Entity Framework Core
+- PostgreSQL with Npgsql
+- ASP.NET Core Identity and JWT authentication
+- Docker configuration
+
+**Tech stack**
+
+<img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+<img src="https://img.shields.io/badge/ASP.NET_Core-Web_API-512BD4?style=flat-square" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/EF_Core-ORM-512BD4?style=flat-square" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square" alt="JWT" />
+<img src="https://img.shields.io/badge/Docker-Configuration-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+
+[Explore NOVA System →](https://github.com/Moslhi/NovaSystem)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚚 WayFlow Assist
+
+**Web Application · Shipment & Delivery Operations**
+
+A web-based system for managing shipments, delivery representatives, and account confirmation workflows through an operational dashboard.
+
+**My role:** Web application development, covering the interface, application workflows, and Supabase integration.
+
+**Core capabilities**
+- Secure sign-in with email confirmation
+- Shipment and delivery representative management
+- Operational dashboard and follow-up
+- Configured handling of unconfirmed accounts
+
+**Tech stack**
+
+<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111315" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Vite-Tooling-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase&logoColor=111315" alt="Supabase" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-Components-111315?style=flat-square" alt="shadcn/ui" />
+
+[Explore WayFlow Assist →](https://github.com/Moslhi/wayflow-assist)
+
+</td>
+</tr>
 </table>
+
+<sub>Descriptions and technology lists are based on the current repository documentation. They describe documented project scope, not a claim that every module is deployed in production.</sub>
 
 ## / 03 — Project Visuals
 
