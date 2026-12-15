@@ -72,6 +72,31 @@ My current direction is to deepen my backend engineering skills and build practi
   </tr>
 </table>
 
+## / 03 — Project Visuals
+
+<p align="center">
+  <strong>NOVA System — Industrial IoT Dashboard</strong><br/>
+  <a href="https://github.com/Moslhi/NovaSystem">
+    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/nova-dashboard.png" alt="NOVA industrial monitoring dashboard preview" width="92%" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>WayFlow Assist — Shipment & Delivery Management</strong><br/>
+  <a href="https://github.com/Moslhi/wayflow-assist">
+    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/wayflow.png" alt="WayFlow Assist project preview" width="92%" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>Moslhey Portfolio — Personal Website</strong><br/>
+  <a href="https://github.com/Moslhi/portfolio2">
+    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/og.png" alt="Moslhey portfolio social preview artwork" width="92%" />
+  </a>
+</p>
+
+> Visual previews are sourced from the existing portfolio project assets. They are presentation images, not claims that every pictured screen is currently deployed or live.
+
 ## / 03 — Technology
 
 ### Development
