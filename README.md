@@ -1,6 +1,10 @@
 # Moslhey
 
 <p align="center">
+  <img src="assets/moslhey-banner.svg" alt="Moslhey — Build, Innovate, Engineer" width="100%" />
+</p>
+
+<p align="center">
   <strong>Mahmoud Mohammed Moslhey</strong><br/>
   Full Stack Developer · AI Applications · Cloud & DevOps
 </p>
@@ -16,6 +20,15 @@
 </p>
 
 ---
+
+## Brand Identity
+
+- **Primary:** Orange `#F07824`
+- **Background:** Charcoal `#111315`
+- **Surface:** Graphite `#24282B`
+- **Text:** Off-white `#F5F5F5`
+- **Muted text:** Gray `#B9BEC2`
+- **Visual direction:** Minimal, technical, high-contrast, and professional. Purple is not part of the brand palette.
 
 ## About
 
