@@ -56,9 +56,9 @@ A backend API for the NOVA dashboard project, providing the application layer fo
 - Industrial service components and Docker configuration
 
 **Tech stack**
-<img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-<img src="https://img.shields.io/badge/ASP.NET_Core-Web_API-512BD4?style=flat-square" alt="ASP.NET Core" />
-<img src="https://img.shields.io/badge/EF_Core-ORM-512BD4?style=flat-square" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/.NET-10-F07824?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+<img src="https://img.shields.io/badge/ASP.NET_Core-Web_API-F07824?style=flat-square" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/EF_Core-ORM-F07824?style=flat-square" alt="Entity Framework Core" />
 <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square" alt="JWT" />
 <img src="https://img.shields.io/badge/Docker-Configuration-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -118,7 +118,7 @@ A bilingual personal portfolio built with React, TypeScript, and Vite. It brings
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Odoo-ERP-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo ERP" />
+  <img src="https://img.shields.io/badge/Odoo-ERP-24282B?style=flat-square&logo=odoo&logoColor=white" alt="Odoo ERP" />
   <img src="https://img.shields.io/badge/Microsoft_Office-Word%20%7C%20Excel%20%7C%20PowerPoint-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
 </p>
 
