@@ -29,31 +29,24 @@
 
 ## / 01 — About
 
-I'm a Full Stack Developer focused on building practical web applications and backend services. I work across the application lifecycle — shaping user-facing experiences, structuring APIs, integrating data services, and connecting the pieces into maintainable products.
+I am a Full Stack Developer dedicated to building robust, practical software. My focus is on backend engineering, API design, and creating maintainable systems. I enjoy shaping the full application lifecycle — from structuring data and backend services to building intuitive, functional interfaces.
 
-I'm currently strengthening my backend engineering foundations while exploring practical AI applications. I'm also developing my knowledge of Linux, networking, cloud infrastructure, and DevOps to better understand how modern software is built, operated, and maintained.
+I am actively deepening my expertise in backend architecture, practical AI integration, and cloud-native practices (Linux, networking, containers).
 
-**Engineering mindset:** start with the problem, make the design understandable, build in small verifiable steps, and improve through testing and feedback.
+**Philosophy:** Understand the problem, design clear solutions, build deliberately, and validate through testing.
 
 ## / 02 — Featured Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Moslhi/NovaSystem">
-  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/nova-dashboard.png" alt="NOVA industrial monitoring dashboard preview" width="100%" />
-</a>
+## / 02 — Featured Work
 
 ### ⚙️ NOVA System
-
 **Backend Engineering · Industrial Dashboard API**
 
 A backend API for the NOVA dashboard project, providing the application layer for data access, identity, authorization, and industrial service workflows.
 
 **My contribution:** Backend development across API structure, persistence, authentication, and authorization.
 
-**Engineering highlights**
+**Key highlights**
 - ASP.NET Core Web API on .NET 10
 - Entity Framework Core with PostgreSQL / Npgsql
 - Identity and JWT-based authentication
@@ -61,7 +54,6 @@ A backend API for the NOVA dashboard project, providing the application layer fo
 - Industrial service components and Docker configuration
 
 **Tech stack**
-
 <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
 <img src="https://img.shields.io/badge/ASP.NET_Core-Web_API-512BD4?style=flat-square" alt="ASP.NET Core" />
 <img src="https://img.shields.io/badge/EF_Core-ORM-512BD4?style=flat-square" alt="Entity Framework Core" />
@@ -71,15 +63,9 @@ A backend API for the NOVA dashboard project, providing the application layer fo
 
 [Explore NOVA System →](https://github.com/Moslhi/NovaSystem)
 
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Moslhi/wayflow-assist">
-  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/wayflow.png" alt="WayFlow Assist shipment and delivery management preview" width="100%" />
-</a>
+---
 
 ### 🚚 WayFlow Assist
-
 **Web Application · Shipment & Delivery Operations**
 
 A web application for shipment operations, helping manage shipments and delivery representatives while supporting account-confirmation workflows through an operational dashboard.
@@ -93,7 +79,6 @@ A web application for shipment operations, helping manage shipments and delivery
 - Configured handling of unconfirmed accounts
 
 **Tech stack**
-
 <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111315" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Vite-Tooling-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
@@ -103,26 +88,14 @@ A web application for shipment operations, helping manage shipments and delivery
 
 [Explore WayFlow Assist →](https://github.com/Moslhi/wayflow-assist)
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<a href="https://github.com/Moslhi/portfolio2">
-  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/og.png" alt="Moslhey personal portfolio preview" width="100%" />
-</a>
+---
 
 ### 🧭 Moslhey Portfolio
-
 **Personal Portfolio · Responsive Web**
 
 A bilingual personal portfolio built with React, TypeScript, and Vite. It brings together project case studies, an English/Arabic experience, and Arabic right-to-left support.
 
 [Explore Portfolio →](https://github.com/Moslhi/portfolio2)
-
-</td>
-</tr>
-</table>
 
 <sub>Visual previews are sourced from existing portfolio assets. They are presentation images, not claims that every pictured screen is currently deployed or live. Project descriptions and technology lists are based on the current repository documentation.</sub>
 
