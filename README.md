@@ -29,11 +29,11 @@
 
 ## / 01 — About
 
-I'm a Full Stack Developer interested in building useful, reliable software. I enjoy working across the application lifecycle — from user-facing interfaces to backend services, data, and integrations.
+I'm a Full Stack Developer focused on building practical web applications and backend services. I work across the application lifecycle — shaping user-facing experiences, structuring APIs, integrating data services, and connecting the pieces into maintainable products.
 
-My current direction is to deepen my backend engineering skills and build practical AI-powered applications, while expanding my knowledge of Linux, networking, cloud infrastructure, and DevOps.
+I'm currently strengthening my backend engineering foundations while exploring practical AI applications. I'm also developing my knowledge of Linux, networking, cloud infrastructure, and DevOps to better understand how modern software is built, operated, and maintained.
 
-**How I approach engineering:** understand the problem, design a clear solution, build deliberately, test the result, and keep improving.
+**Engineering mindset:** start with the problem, make the design understandable, build in small verifiable steps, and improve through testing and feedback.
 
 ## / 02 — Featured Work
 
@@ -49,16 +49,16 @@ My current direction is to deepen my backend engineering skills and build practi
 
 **Backend Engineering · Industrial Dashboard API**
 
-A backend API for the NOVA dashboard, built to support application data, identity, authorization, and industrial service workflows.
+A backend API for the NOVA dashboard project, providing the application layer for data access, identity, authorization, and industrial service workflows.
 
-**My role:** Backend development, focusing on API structure, data access, authentication, and authorization components.
+**My contribution:** Backend development across API structure, persistence, authentication, and authorization.
 
-**Core components**
+**Engineering highlights**
 - ASP.NET Core Web API on .NET 10
-- Entity Framework Core
-- PostgreSQL with Npgsql
-- ASP.NET Core Identity and JWT authentication
-- Docker configuration
+- Entity Framework Core with PostgreSQL / Npgsql
+- Identity and JWT-based authentication
+- API controllers, DTOs, data models, and migrations
+- Industrial service components and Docker configuration
 
 **Tech stack**
 
@@ -82,11 +82,11 @@ A backend API for the NOVA dashboard, built to support application data, identit
 
 **Web Application · Shipment & Delivery Operations**
 
-A web-based system for managing shipments, delivery representatives, and account confirmation workflows through an operational dashboard.
+A web application for shipment operations, helping manage shipments and delivery representatives while supporting account-confirmation workflows through an operational dashboard.
 
-**My role:** Web application development, covering the interface, application workflows, and Supabase integration.
+**My contribution:** Web application development across the interface, application workflows, and Supabase integration.
 
-**Core capabilities**
+**Key capabilities**
 - Secure sign-in with email confirmation
 - Shipment and delivery representative management
 - Operational dashboard and follow-up
@@ -116,7 +116,7 @@ A web-based system for managing shipments, delivery representatives, and account
 
 **Personal Portfolio · Responsive Web**
 
-A bilingual portfolio built with React, TypeScript, and Vite, including Arabic RTL support and project case studies.
+A bilingual personal portfolio built with React, TypeScript, and Vite. It brings together project case studies, an English/Arabic experience, and Arabic right-to-left support.
 
 [Explore Portfolio →](https://github.com/Moslhi/portfolio2)
 
@@ -135,7 +135,7 @@ A bilingual portfolio built with React, TypeScript, and Vite, including Arabic R
 
 <p align="center"><strong>Backend, Data & Platforms</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,postgres,supabase,git,github,vscode&theme=dark" alt=".NET, PostgreSQL, Supabase, Git, GitHub, and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=dotnet,postgres,supabase,docker,git,github&theme=dark" alt=".NET, PostgreSQL, Supabase, Docker, Git, and GitHub" />
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ A bilingual portfolio built with React, TypeScript, and Vite, including Arabic R
   <img src="https://img.shields.io/badge/Microsoft_Office-Word%20%7C%20Excel%20%7C%20PowerPoint-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
 </p>
 
-<sub>Technologies shown here are based on the projects and tools represented in this profile; the icons are not proficiency ratings.</sub>
+<sub>Technologies shown here are drawn from the featured projects and confirmed tools represented in this profile. Icons indicate use or project context, not proficiency levels.</sub>
 
 ## / 04 — GitHub Activity
 
