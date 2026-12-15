@@ -41,6 +41,10 @@ My current direction is to deepen my backend engineering skills and build practi
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Moslhi/NovaSystem">
+  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/nova-dashboard.png" alt="NOVA industrial monitoring dashboard preview" width="100%" />
+</a>
+
 ### ⚙️ NOVA System
 
 **Backend Engineering · Industrial Dashboard API**
@@ -70,6 +74,10 @@ A backend API for the NOVA dashboard, built to support application data, identit
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Moslhi/wayflow-assist">
+  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/wayflow.png" alt="WayFlow Assist shipment and delivery management preview" width="100%" />
+</a>
+
 ### 🚚 WayFlow Assist
 
 **Web Application · Shipment & Delivery Operations**
@@ -97,36 +105,28 @@ A web-based system for managing shipments, delivery representatives, and account
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/Moslhi/portfolio2">
+  <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/og.png" alt="Moslhey personal portfolio preview" width="100%" />
+</a>
+
+### 🧭 Moslhey Portfolio
+
+**Personal Portfolio · Responsive Web**
+
+A bilingual portfolio built with React, TypeScript, and Vite, including Arabic RTL support and project case studies.
+
+[Explore Portfolio →](https://github.com/Moslhi/portfolio2)
+
+</td>
+</tr>
 </table>
 
-<sub>Descriptions and technology lists are based on the current repository documentation. They describe documented project scope, not a claim that every module is deployed in production.</sub>
+<sub>Visual previews are sourced from existing portfolio assets. They are presentation images, not claims that every pictured screen is currently deployed or live. Project descriptions and technology lists are based on the current repository documentation.</sub>
 
-## / 03 — Project Visuals
-
-<p align="center">
-  <strong>NOVA System — Industrial IoT Dashboard</strong><br/>
-  <a href="https://github.com/Moslhi/NovaSystem">
-    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/nova-dashboard.png" alt="NOVA industrial monitoring dashboard preview" width="92%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>WayFlow Assist — Shipment & Delivery Management</strong><br/>
-  <a href="https://github.com/Moslhi/wayflow-assist">
-    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/wayflow.png" alt="WayFlow Assist project preview" width="92%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Moslhey Portfolio — Personal Website</strong><br/>
-  <a href="https://github.com/Moslhi/portfolio2">
-    <img src="https://raw.githubusercontent.com/Moslhi/portfolio2/main/public/images/og.png" alt="Moslhey portfolio social preview artwork" width="92%" />
-  </a>
-</p>
-
-> Visual previews are sourced from the existing portfolio project assets. They are presentation images, not claims that every pictured screen is currently deployed or live.
-
-## / 04 — Technology & Tools
+## / 03 — Technology & Tools
 
 <p align="center"><strong>Languages & Frontend</strong></p>
 <p align="center">
@@ -145,7 +145,7 @@ A web-based system for managing shipments, delivery representatives, and account
 
 <sub>Technologies shown here are based on the projects and tools represented in this profile; the icons are not proficiency ratings.</sub>
 
-## / 05 — GitHub Activity
+## / 04 — GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moslhi&layout=compact&hide_border=true&bg_color=0D1117&title_color=F07824&text_color=E6EDF3&langs_count=8" alt="Most used programming languages" />
@@ -157,7 +157,7 @@ A web-based system for managing shipments, delivery representatives, and account
 
 <sub>These cards are provided by external services and may take time to refresh or occasionally become unavailable. Language percentages reflect detected repository code, not a measure of proficiency.</sub>
 
-## / 06 — Current Focus
+## / 05 — Current Focus
 
 | Area | What I'm working toward |
 |---|---|
@@ -166,7 +166,7 @@ A web-based system for managing shipments, delivery representatives, and account
 | Cloud & DevOps | Linux, networking, deployment, containers, and cloud fundamentals |
 | Engineering Quality | Security awareness, testing, documentation, and maintainability |
 
-## / 07 — Principles
+## / 06 — Principles
 
 - Build for real problems, not just demos.
 - Keep code understandable and maintainable.
@@ -174,13 +174,13 @@ A web-based system for managing shipments, delivery representatives, and account
 - Document setup and configuration clearly.
 - Be honest about what is implemented and what is still evolving.
 
-## / 08 — Certifications & Learning
+## / 07 — Certifications & Learning
 
 - **ICDL** — Unix Academy
 
 <sub>Only the certification explicitly identified is listed here. Additional credentials can be added when their exact names and issuers are confirmed.</sub>
 
-## / 09 — Contact
+## / 08 — Contact
 
 <p align="center">
   <a href="https://github.com/Moslhi">
