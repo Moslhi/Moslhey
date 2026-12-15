@@ -1,40 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
-  <title id="title">Moslhey — Build. Innovate. Engineer.</title>
-  <desc id="desc">A refined charcoal and orange engineering brand banner.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300" role="img" aria-labelledby="title desc">
+  <title id="title">MOSLHEY — Build. Innovate. Engineer.</title>
+  <desc id="desc">Minimal charcoal and orange engineering identity banner.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#111315"/>
       <stop offset="1" stop-color="#24282B"/>
     </linearGradient>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F07824"/>
       <stop offset="1" stop-color="#FF9A45"/>
     </linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#F5F5F5" stroke-opacity=".045" stroke-width="1"/>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#F5F5F5" stroke-opacity=".045"/>
     </pattern>
   </defs>
-
-  <rect width="1400" height="420" rx="26" fill="url(#background)"/>
-  <rect width="1400" height="420" rx="26" fill="url(#grid)"/>
-  <path d="M920 0H1400V420H1090Z" fill="#F07824" opacity=".035"/>
-  <circle cx="1190" cy="210" r="245" fill="none" stroke="#F07824" stroke-opacity=".13" stroke-width="1.5"/>
-  <circle cx="1190" cy="210" r="190" fill="none" stroke="#F07824" stroke-opacity=".11" stroke-width="1.5"/>
-  <circle cx="1190" cy="210" r="135" fill="none" stroke="#F07824" stroke-opacity=".09" stroke-width="1.5"/>
-
-  <rect x="92" y="92" width="7" height="236" rx="3.5" fill="url(#orange)"/>
-  <text x="137" y="190" fill="#F5F5F5" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="7">MOSLHEY</text>
-  <rect x="141" y="216" width="430" height="4" rx="2" fill="url(#orange)"/>
-  <text x="141" y="270" fill="#FF9A45" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="5">BUILD  /  INNOVATE  /  ENGINEER</text>
-  <text x="141" y="315" fill="#B9BEC2" font-family="Inter, Arial, sans-serif" font-size="19" letter-spacing="1.2">SOFTWARE DEVELOPMENT  ·  AI APPLICATIONS  ·  BACKEND ENGINEERING</text>
-
-  <g transform="translate(1082 102)" fill="none" stroke="url(#orange)" stroke-width="3">
-    <path d="M108 0 216 62v124l-108 62L0 186V62Z" opacity=".8"/>
-    <path d="m108 42 72 42v82l-72 42-72-42V84Z" opacity=".65"/>
-    <path d="M108 0v42m108 20-36 22M216 186l-36-20M108 248v-40M0 186l36-20M0 62l36 22" opacity=".55"/>
-    <path d="m108 85 35 20v40l-35 20-35-20v-40Z" opacity=".9"/>
+  <rect width="1400" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1400" height="300" rx="24" fill="url(#grid)"/>
+  <path d="M940 0H1400V300H1080Z" fill="#F07824" opacity=".045"/>
+  <circle cx="1190" cy="150" r="185" fill="none" stroke="#F07824" stroke-opacity=".16"/>
+  <circle cx="1190" cy="150" r="135" fill="none" stroke="#F07824" stroke-opacity=".13"/>
+  <circle cx="1190" cy="150" r="85" fill="none" stroke="#F07824" stroke-opacity=".1"/>
+  <path d="M86 62V238" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+  <text x="122" y="150" fill="#F5F5F5" font-family="Inter,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="7">MOSLHEY</text>
+  <path d="M126 177H500" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="126" y="218" fill="#FF9A45" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">BUILD  /  INNOVATE  /  ENGINEER</text>
+  <text x="126" y="252" fill="#B9BEC2" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="2">SOFTWARE  ·  BACKEND  ·  AI APPLICATIONS</text>
+  <g transform="translate(1115 75)" fill="none" stroke="url(#accent)" stroke-width="3">
+    <path d="M75 0 150 43v86l-75 43L0 129V43Z"/>
+    <path d="m75 31 47 27v55l-47 27-47-27V58Z" opacity=".65"/>
+    <path d="m75 62 20 12v24l-20 12-20-12V74Z"/>
   </g>
-
-  <path d="M137 355H1260" stroke="#F07824" stroke-opacity=".22" stroke-width="1"/>
-  <text x="137" y="382" fill="#B9BEC2" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="3">INDEPENDENT SOFTWARE BUILDER</text>
 </svg>
