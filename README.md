@@ -37,7 +37,6 @@ I am actively deepening my expertise in backend architecture, practical AI integ
 
 ## / 02 — Featured Work
 
-## / 02 — Featured Work
 
 ### ⚙️ NOVA System
 **Backend Engineering · Industrial Dashboard API**
