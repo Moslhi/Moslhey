@@ -63,7 +63,7 @@ A backend API for the NOVA dashboard project, providing the application layer fo
 <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square" alt="JWT" />
 <img src="https://img.shields.io/badge/Docker-Configuration-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 
-[Explore NOVA System →](https://github.com/Moslhi/NovaSystem)
+[View public NOVA case study](https://github.com/Moslhi/portfolio2/blob/main/src/data/projects.ts) · Source repository is private.
 
 ---
 
@@ -92,7 +92,7 @@ A web application for shipment operations, helping manage shipments and delivery
 <img src="https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/shadcn%2Fui-Components-111315?style=flat-square" alt="shadcn/ui" />
 
-[Explore WayFlow Assist](https://github.com/Moslhi/wayflow-assist)
+[View public WayFlow case study](https://github.com/Moslhi/portfolio2/blob/main/src/data/projects.ts) · Source repository is private.
 
 ---
 
